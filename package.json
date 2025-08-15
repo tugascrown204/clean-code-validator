@@ -1,0 +1,17 @@
+{
+  "name": "clean-code-validator",
+  "version": "1.0.0",
+  "description": "A command-line tool for analyzing code cleanliness.",
+  "main": "src/index.js",
+  "bin": {
+    "clean-code-validator": "src/cli.js"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "jest": "^27.0.0"
+  },
+  "license": "MIT"
+}
